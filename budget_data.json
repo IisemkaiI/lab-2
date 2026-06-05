@@ -1,0 +1,15 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "вшп 1",
+      "type": "income"
+    },
+    {
+      "id": 2,
+      "name": "321",
+      "type": "expense"
+    }
+  ],
+  "transactions": []
+}
